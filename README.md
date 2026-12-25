@@ -2,8 +2,6 @@
  
 I'm a second-year BTech student at IIT Kharagpur, learning machine learning by building small projects and checking where they fail.
  
-**Looking for:** ML and data science internships, remote from January to April 2027 or full-time from May to July 2027.
- 
 ## Projects
  
 ### [Steel surface defect classification](https://github.com/krishan1145/steel-defect-classification) · [Live demo](https://krishan-steel-defect-classification.streamlit.app/)
